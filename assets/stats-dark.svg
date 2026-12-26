@@ -3,8 +3,8 @@
 <clipPath id="c"><rect x="32" y="118" width="776" height="10" rx="5"/></clipPath>
 <text x="32" y="60" font-size="34" font-weight="700" fill="#f3efe6">337</text>
 <text x="32" y="86" font-size="15" fill="#a9a394">Contributions this year</text>
-<text x="300" y="60" font-size="34" font-weight="700" fill="#f3efe6">9</text>
-<text x="300" y="86" font-size="15" fill="#a9a394">Merged pull requests</text>
+<text x="300" y="60" font-size="34" font-weight="700" fill="#f3efe6">5</text>
+<text x="300" y="86" font-size="15" fill="#a9a394">Open-source apps</text>
 <text x="568" y="60" font-size="34" font-weight="700" fill="#f3efe6">12</text>
 <text x="568" y="86" font-size="15" fill="#a9a394">Releases</text>
 <rect clip-path="url(#c)" x="32.0" y="118" width="352.6" height="10" fill="#3178c6"/>

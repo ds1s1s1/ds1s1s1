@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="Ds1s1, software developer">
+<img src="assets/header.png" alt="Ds1s1, software developer">
 
 I build desktop apps for Windows, plus tools for networks and developers.
 
@@ -66,5 +66,5 @@ Steam backlog planner that works out when each game gets finished.<br><br>
 
 <picture>
 <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
-<img src="assets/stats-dark.svg" alt="Contributions, merged pull requests, releases and top languages">
+<img src="assets/stats-dark.svg" alt="Contributions, open-source apps, releases and top languages">
 </picture>

@@ -4,7 +4,6 @@ import collections, json, os, urllib.request
 USER = "ds1s1s1"
 QUERY = """query($u:String!){user(login:$u){
  contributionsCollection{contributionCalendar{totalContributions}}
- pullRequests(states:MERGED){totalCount}
  repositories(first:100,isFork:false,privacy:PUBLIC,ownerAffiliations:OWNER){nodes{
   releases{totalCount} languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}}}}"""
 THEMES = {
@@ -28,7 +27,7 @@ def draw(user, t):
     repos = user["repositories"]["nodes"]
     numbers = [
         (user["contributionsCollection"]["contributionCalendar"]["totalContributions"], "Contributions this year"),
-        (user["pullRequests"]["totalCount"], "Merged pull requests"),
+        (sum(r["releases"]["totalCount"] > 0 for r in repos), "Open-source apps"),
         (sum(r["releases"]["totalCount"] for r in repos), "Releases"),
     ]
     size, color = collections.Counter(), {}
