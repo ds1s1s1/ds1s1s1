@@ -1,27 +1,70 @@
-<img src="assets/banner.png" alt="ds1s1s1. Free Windows apps, in Arabic and English. برامج ويندوز مجانية بالعربي والإنجليزي">
+<img src="assets/banner.png" alt="Ds1s1, software developer">
 
-I build free, open-source Windows apps. Each one works fully in English and in Arabic, with a proper right-to-left layout.
+I build desktop apps for Windows, plus tools for networks and developers.
 
-<p dir="rtl">أسوي برامج ويندوز مجانية ومفتوحة المصدر، وكل برنامج يشتغل كامل بالعربي والإنجليزي.</p>
+## Projects
 
-## Apps · البرامج
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/mawja.svg" width="40" align="left" alt="">
+<b><a href="https://github.com/ds1s1s1/Mawja">Mawja</a></b><br>
+<sub>Python · Flutter · TypeScript</sub><br><br>
+Band and cell-tower lock for 4G/5G home routers, with live signal data and speed tests.<br><br>
+<a href="https://github.com/ds1s1s1/Mawja/releases/latest"><img src="https://img.shields.io/github/v/release/ds1s1s1/Mawja?label=release&color=0b6477" alt="Latest release"></a>
+</td>
+<td width="50%" valign="top">
+<img src="assets/meshdev.png" width="40" align="left" alt="">
+<b><a href="https://github.com/ds1s1s1/meshdev">MeshDev</a></b><br>
+<sub>TypeScript · Electron · MCP</sub><br><br>
+Desktop studio for running a team of AI coding agents on one codebase.<br><br>
+<a href="https://github.com/ds1s1s1/meshdev/releases/latest"><img src="https://img.shields.io/github/v/release/ds1s1s1/meshdev?label=release&color=2b78e4" alt="Latest release"></a>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<img src="assets/peekaboo.png" width="40" align="left" alt="">
+<b><a href="https://github.com/ds1s1s1/peekaboo">Peekaboo</a></b><br>
+<sub>Rust · Tauri · Win32</sub><br><br>
+Secondary-monitor blackout and hardware backlight control over DDC/CI.<br><br>
+<a href="https://github.com/ds1s1s1/peekaboo/releases/latest"><img src="https://img.shields.io/github/v/release/ds1s1s1/peekaboo?label=release&color=b7791f" alt="Latest release"></a>
+</td>
+<td valign="top">
+<img src="assets/sada.svg" width="40" align="left" alt="">
+<b><a href="https://github.com/ds1s1s1/sada">Sada</a></b><br>
+<sub>Rust · Tauri · WASAPI</sub><br><br>
+Media controls and a per-app volume mixer inside the Windows taskbar.<br><br>
+<a href="https://github.com/ds1s1s1/sada/releases/latest"><img src="https://img.shields.io/github/v/release/ds1s1s1/sada?label=release&color=b7791f" alt="Latest release"></a>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<img src="assets/questa.png" width="40" align="left" alt="">
+<b><a href="https://github.com/ds1s1s1/questa">Questa</a></b><br>
+<sub>TypeScript · Electron · SQLite</sub><br><br>
+Steam backlog planner that works out when each game gets finished.<br><br>
+<a href="https://github.com/ds1s1s1/questa/releases/latest"><img src="https://img.shields.io/github/v/release/ds1s1s1/questa?label=release&color=b7791f" alt="Latest release"></a>
+</td>
+<td valign="top">
+<b>Open source</b><br>
+<sub>Open pull requests</sub><br><br>
+<a href="https://github.com/rustdesk/rustdesk/pull/17862">rustdesk/rustdesk</a><br>
+<a href="https://github.com/Stirling-Tools/Stirling-PDF/pull/9489">Stirling-Tools/Stirling-PDF</a><br>
+<a href="https://github.com/Mintplex-Labs/anything-llm/pull/7973">Mintplex-Labs/anything-llm</a>
+</td>
+</tr>
+</table>
 
-| App | What it does | |
-| :-- | :-- | :-- |
-| <img src="assets/mawja.svg" width="44" alt=""><br>**[Mawja](https://github.com/ds1s1s1/Mawja)**<br><span dir="rtl">موجة</span> | Locks 4G/5G bands and towers on Huawei, Brovi, ZTE and TP-Link routers, and tests speed and ping. Also on Android.<br><span dir="rtl">يثبّت ترددات وأبراج راوتر 5G ويقيس السرعة والبنق</span> | [Get it](https://github.com/ds1s1s1/Mawja/releases/latest)<br>[Website](https://ds1s1s1.github.io/Mawja/) |
-| <img src="assets/meshdev.png" width="44" alt=""><br>**[MeshDev](https://github.com/ds1s1s1/meshdev)** | Runs a team of AI coding agents on one project: shared plan, file locks, Git review and safe merge.<br><span dir="rtl">يشغّل فريق وكلاء برمجة على مشروع واحد</span> | [Get it](https://github.com/ds1s1s1/meshdev/releases/latest) |
-| <img src="assets/peekaboo.png" width="44" alt=""><br>**[Peekaboo](https://github.com/ds1s1s1/peekaboo)**<br><span dir="rtl">بيكابو</span> | Blacks out your second monitor and dims its real backlight.<br><span dir="rtl">يعتّم الشاشة الثانية ويخفض إضاءتها الفعلية</span> | [Get it](https://github.com/ds1s1s1/peekaboo/releases/latest) |
-| <img src="assets/sada.svg" width="44" alt=""><br>**[Sada](https://github.com/ds1s1s1/sada)**<br><span dir="rtl">صدى</span> | Controls music, per-app volume and the audio output from the taskbar.<br><span dir="rtl">يتحكم بالصوت والوسائط من شريط المهام</span> | [Get it](https://github.com/ds1s1s1/sada/releases/latest) |
-| <img src="assets/questa.png" width="44" alt=""><br>**[Questa](https://github.com/ds1s1s1/questa)**<br><span dir="rtl">كويستا</span> | Turns your Steam library into a schedule for finishing your games.<br><span dir="rtl">يحوّل مكتبة Steam إلى جدول تختم فيه ألعابك</span> | [Get it](https://github.com/ds1s1s1/questa/releases/latest) |
+## Stack
 
-<a href="https://ds1s1s1.github.io/Mawja/"><img src="https://raw.githubusercontent.com/ds1s1s1/Mawja/main/docs/img/en-bands.png" alt="Mawja's band lock screen, with demo data"></a>
+<picture>
+<source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+<img src="assets/stack-dark.svg" alt="Rust, Tauri, TypeScript, React, Electron, Python, Flutter, C#, Node.js, SQLite, GitHub Actions">
+</picture>
 
-## Arabic for other projects · تعريب مشاريع أخرى
+## Stats
 
-Arabic translations I have sent, waiting for review:
-
-- [RustDesk](https://github.com/rustdesk/rustdesk/pull/17862): the strings that were still missing
-- [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF/pull/9489): the strings that were still missing
-- [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/pull/7973): 199 labels that said something else
-
-<sub>Built with Rust, Tauri, TypeScript, Electron, Python and Flutter.</sub>
+<picture>
+<source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
+<img src="assets/stats-dark.svg" alt="Contributions, merged pull requests, releases and top languages">
+</picture>

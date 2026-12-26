@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 196" width="840" height="196" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif">
+<rect x=".5" y=".5" width="839" height="195" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<clipPath id="c"><rect x="32" y="118" width="776" height="10" rx="5"/></clipPath>
+<text x="32" y="60" font-size="34" font-weight="700" fill="#1f2328">336</text>
+<text x="32" y="86" font-size="15" fill="#59636e">Contributions this year</text>
+<text x="300" y="60" font-size="34" font-weight="700" fill="#1f2328">40</text>
+<text x="300" y="86" font-size="15" fill="#59636e">Merged pull requests</text>
+<text x="568" y="60" font-size="34" font-weight="700" fill="#1f2328">12</text>
+<text x="568" y="86" font-size="15" fill="#59636e">Releases</text>
+<rect clip-path="url(#c)" x="32.0" y="118" width="352.9" height="10" fill="#3178c6"/>
+<circle cx="37" cy="158" r="5" fill="#3178c6"/>
+<text x="49" y="163" font-size="15" fill="#1f2328">TypeScript <tspan fill="#59636e">46%</tspan></text>
+<rect clip-path="url(#c)" x="387.9" y="118" width="173.1" height="10" fill="#3572A5"/>
+<circle cx="195" cy="158" r="5" fill="#3572A5"/>
+<text x="207" y="163" font-size="15" fill="#1f2328">Python <tspan fill="#59636e">23%</tspan></text>
+<rect clip-path="url(#c)" x="564.0" y="118" width="90.5" height="10" fill="#dea584"/>
+<circle cx="353" cy="158" r="5" fill="#dea584"/>
+<text x="365" y="163" font-size="15" fill="#1f2328">Rust <tspan fill="#59636e">12%</tspan></text>
+<rect clip-path="url(#c)" x="657.5" y="118" width="72.5" height="10" fill="#f1e05a"/>
+<circle cx="511" cy="158" r="5" fill="#f1e05a"/>
+<text x="523" y="163" font-size="15" fill="#1f2328">JavaScript <tspan fill="#59636e">10%</tspan></text>
+<rect clip-path="url(#c)" x="733.0" y="118" width="72.0" height="10" fill="#00B4AB"/>
+<circle cx="669" cy="158" r="5" fill="#00B4AB"/>
+<text x="681" y="163" font-size="15" fill="#1f2328">Dart <tspan fill="#59636e">10%</tspan></text>
+</svg>
